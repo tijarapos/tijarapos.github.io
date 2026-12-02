@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tijara HMS — hostel management for Pakistan</title>
+    <meta
+      name="description"
+      content="Offline hostel management for boys', girls' and working hostels in Pakistan. Rooms and beds, residents, rent and mess charged by themselves, payments with receipts, the gate, roll call and profit. 14-day free trial."
+    />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b1220" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="../assets/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+    <meta property="og:title" content="Tijara HMS — every bed, every rupee" />
+    <meta
+      property="og:description"
+      content="Offline hostel management for Pakistan. Free 14-day trial for Windows, Mac and Linux."
+    />
+    <meta property="og:image" content="https://tijarapos.github.io/assets/shots/hms/rooms.jpg" />
+    <meta property="og:url" content="https://tijarapos.github.io/hms/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..700&family=Geist:wght@400..700&family=Geist+Mono:wght@500&family=Noto+Naskh+Arabic:wght@500&display=swap"
+    />
+    <link rel="stylesheet" href="../styles.css" />
+    <script>
+      // Apply a saved theme before first paint so there's no flash.
+      try {
+        const t = localStorage.getItem('theme')
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="top">
+      <div class="wrap top-row">
+        <a class="brand" href="./" aria-label="Tijara HMS home">
+          <img class="mark" src="../assets/mark-emerald.svg" alt="" width="26" height="20" />
+          <span>Tijara HMS</span>
+        </a>
+        <nav id="nav" aria-label="Sections">
+          <a href="#features">Features</a>
+          <a href="#team">Your team</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+          <a href="../">Tijara POS</a>
+        </nav>
+        <button class="theme" type="button" aria-label="Switch to dark theme">
+          <svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" /></svg>
+          <svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
+        </button>
+        <a class="btn btn-sm" href="#download">Download</a>
+        <button class="menu" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="wrap">
+          <div class="hero-copy">
+            <p class="kicker">
+              Hostel management for Pakistan
+              <span class="dot" aria-hidden="true">·</span>
+              <span lang="ur" dir="rtl">ہر بستر، ہر روپیہ</span>
+            </p>
+            <h1>Every bed and every rupee, on your hostel's own computer.</h1>
+            <p class="lede">
+              Rooms and beds, residents, rent and mess, the gate and the money out, in one app. Rent
+              is charged on the 1st by itself, every payment gets a receipt, and it keeps working when
+              the internet doesn't.
+            </p>
+            <div class="cta">
+              <a class="btn btn-lg" id="hero-download" href="#download">
+                <span id="hero-download-label">Download free trial</span>
+              </a>
+              <a class="btn btn-lg btn-secondary" href="#contact">Book a demo</a>
+            </div>
+            <p class="fine">14 days free, every feature. Windows, Mac and Linux.</p>
+          </div>
+        </div>
+        <div class="wrap">
+          <figure class="shot shot-hero">
+            <img
+              src="../assets/shots/hms/rooms.jpg"
+              width="1600"
+              height="961"
+              alt="Tijara HMS rooms board with every bed shown as free, taken or booked"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="facts" aria-label="At a glance">
+        <ul class="wrap facts-row">
+          <li><b>Offline first</b><span>Runs with no internet</span></li>
+          <li><b>Rent by itself</b><span>Charged on the 1st, fair for mid-month moves</span></li>
+          <li><b><span lang="ur">اردو</span> or English</b><span>For each person who signs in</span></li>
+          <li><b>One app, many hostels</b><span>Boys, girls or both</span></li>
+        </ul>
+      </section>
+
+      <section id="features" class="section section-muted">
+        <div class="wrap">
+          <header class="section-head">
+            <h2>Everything a hostel runs on</h2>
+            <p>From the first check-in to the month's profit, without a server or a monthly fee.</p>
+          </header>
+
+          <div class="feature">
+            <div class="feature-copy">
+              <h3>Residents, rooms and beds</h3>
+              <p>
+                See every bed at a glance: free, taken or booked. Check a resident in, move them to
+                another bed or check them out in a click, with their guardian, institute and deposit
+                kept on file.
+              </p>
+            </div>
+            <figure class="shot">
+              <img src="../assets/shots/hms/residents.jpg" width="1600" height="961" loading="lazy" alt="Resident list with rooms, beds and balances" />
+            </figure>
+          </div>
+
+          <div class="feature feature-flip">
+            <div class="feature-copy">
+              <h3>Dues and payments</h3>
+              <p>
+                Rent, mess and services are charged on the 1st by themselves. Take cash, bank,
+                JazzCash or Easypaisa and print a numbered receipt every time. Who owes what is one
+                screen away.
+              </p>
+            </div>
+            <figure class="shot">
+              <img src="../assets/shots/hms/dues.jpg" width="1600" height="961" loading="lazy" alt="Dues screen with each resident's balance and the month's collection" />
+            </figure>
+          </div>
+
+          <div class="feature">
+            <div class="feature-copy">
+              <h3>A gate that knows</h3>
+              <p>
+                Out and back in by keyboard, late arrivals after curfew marked, visitors logged, and
+                a roll call every night for girls' hostels. Leave and complaints are kept with each
+                resident.
+              </p>
+            </div>
+            <figure class="shot">
+              <img src="../assets/shots/hms/gate.jpg" width="1600" height="961" loading="lazy" alt="Gate log with residents going out and coming back" />
+            </figure>
+          </div>
+
+          <div class="feature feature-flip">
+            <div class="feature-copy">
+              <h3>Know your profit</h3>
+              <p>
+                Expenses and staff salaries go in; profit by month and by hostel comes out, set
+                against the months before. A cash book and Excel export for your accountant.
+              </p>
+            </div>
+            <figure class="shot">
+              <img src="../assets/shots/hms/reports.jpg" width="1600" height="961" loading="lazy" alt="Profit report by month with income and expenses" />
+            </figure>
+          </div>
+
+          <dl class="grid">
+            <div><dt>Several hostels</dt><dd>One app for all of them, profit side by side, each staff member in their own.</dd></div>
+            <div><dt>Mess and services</dt><dd>Mess days away taken off, laundry or AC charged only to those who take them.</dd></div>
+            <div><dt>Receipt printers</dt><dd>58 and 80 mm thermal printers, through the driver or straight over USB or the network, with a cash drawer.</dd></div>
+            <div><dt>Automatic backups</dt><dd>Every day and when the app closes, to a USB drive, Google Drive or email, optionally locked.</dd></div>
+            <div><dt>Activity log</dt><dd>Every payment, check-in and change, with who did it and when. Nobody can edit it.</dd></div>
+            <div><dt>Help on every screen</dt><dd>Short articles, guided tours and sample hostels to practise on.</dd></div>
+            <div><dt>Undo mistakes</dt><dd>A wrong payment, check-out or deposit can be undone, and the log keeps both.</dd></div>
+            <div><dt>Your data stays local</dt><dd>Everything lives on your computer. Nothing is sent to us; uninstalling keeps it.</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section id="team" class="section">
+        <div class="wrap split">
+          <header class="section-head">
+            <h2>Your team, each in their part</h2>
+            <p>
+              Everyone signs in with their own account and sees only their work. The owner sees
+              everything, in every hostel.
+            </p>
+          </header>
+          <table class="keys">
+            <caption class="sr">Roles</caption>
+            <tbody>
+              <tr><th>Owner</th><td>Everything: hostels, people, money, settings and the licence</td></tr>
+              <tr><th>Warden</th><td>Rooms, residents, payments, the gate, leave and complaints</td></tr>
+              <tr><th>Accountant</th><td>Dues, payments, expenses, salaries and reports</td></tr>
+              <tr><th>Gate keeper</th><td>The gate and visitors only; no rents or money</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="download" class="section section-muted">
+        <div class="wrap">
+          <header class="section-head">
+            <h2>Download Tijara HMS</h2>
+            <p id="release-line">Every feature free for 14 days, no card needed. A one-time licence keeps it running after.</p>
+          </header>
+          <div class="os-grid">
+            <a class="os" data-asset="win-x64.exe" href="https://github.com/AhsanRao/tijara-hms-releases/releases/latest">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5.5 10.5 4.5v7H3zM12 4.3 21 3v8.5h-9zM3 12.5h7.5v7L3 18.5zM12 12.5h9V21l-9-1.3z" /></svg>
+              <b>Windows</b><span>Windows 10 or 11, 64-bit</span>
+            </a>
+            <a class="os" data-asset="mac-arm64.dmg" href="https://github.com/AhsanRao/tijara-hms-releases/releases/latest">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M16.5 3c.2 1.6-.9 3.3-2.5 3.5-.2-1.5 1-3.2 2.5-3.5zM19.6 16.6c-.6 1.4-1.6 3.4-3 3.4-1.3 0-1.6-.8-3.2-.8s-2 .8-3.3.8c-1.4 0-2.5-2.2-3.1-3.6-1.4-3.2-.6-7.6 2.6-7.7 1.3 0 2.2.9 3.2.9s1.8-.9 3.4-.9c1.1 0 2.3.6 3 1.6-2.7 1.6-2.2 5.4.4 6.3z" /></svg>
+              <b>Mac, Apple silicon</b><span>M1 and newer</span>
+            </a>
+            <a class="os" data-asset="mac-x64.dmg" href="https://github.com/AhsanRao/tijara-hms-releases/releases/latest">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M16.5 3c.2 1.6-.9 3.3-2.5 3.5-.2-1.5 1-3.2 2.5-3.5zM19.6 16.6c-.6 1.4-1.6 3.4-3 3.4-1.3 0-1.6-.8-3.2-.8s-2 .8-3.3.8c-1.4 0-2.5-2.2-3.1-3.6-1.4-3.2-.6-7.6 2.6-7.7 1.3 0 2.2.9 3.2.9s1.8-.9 3.4-.9c1.1 0 2.3.6 3 1.6-2.7 1.6-2.2 5.4.4 6.3z" /></svg>
+              <b>Mac, Intel</b><span>Older Macs</span>
+            </a>
+            <a class="os" data-asset="linux-amd64.deb" href="https://github.com/AhsanRao/tijara-hms-releases/releases/latest">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3c-2.2 0-3.3 2-3.3 4.5 0 1.6-.4 2.6-1.4 4-1.3 1.8-2.3 3.8-2.3 5.6 0 .8.3 1.5 1 1.9 1.6 1 3.4 2 6 2s4.4-1 6-2c.7-.4 1-1.1 1-1.9 0-1.8-1-3.8-2.3-5.6-1-1.4-1.4-2.4-1.4-4C15.3 5 14.2 3 12 3z" /></svg>
+              <b>Linux</b><span>.deb for Ubuntu and Debian</span>
+            </a>
+          </div>
+          <p class="install-note">
+            First time? Windows and Mac show a one-time warning, the same as for Tijara POS.
+            <a href="../#install">See how to open it</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://github.com/AhsanRao/tijara-hms-releases/releases">All versions</a>
+          </p>
+        </div>
+      </section>
+
+      <section id="pricing" class="section">
+        <div class="wrap">
+          <header class="section-head">
+            <h2>Pay once. No monthly fee.</h2>
+            <p>Try it with your real hostel. When you buy, your records stay exactly where they are.</p>
+          </header>
+          <div class="plans">
+            <article class="plan">
+              <h3>Free trial</h3>
+              <p class="price">14 days</p>
+              <ul class="checks">
+                <li>Every feature unlocked</li>
+                <li>Your real rooms, residents and payments</li>
+                <li>Keep all records when you buy</li>
+              </ul>
+              <a class="btn btn-secondary" href="#download">Start the trial</a>
+            </article>
+            <article class="plan plan-main">
+              <h3>Hostel licence</h3>
+              <p class="price">One-time</p>
+              <ul class="checks">
+                <li>A licence key for your hostel business</li>
+                <li>Updates included for the period on your key</li>
+                <li>Activates offline, no internet check</li>
+              </ul>
+              <a class="btn" href="https://wa.me/923106884650?text=Assalam%20o%20Alaikum%2C%20what%20is%20the%20price%20of%20a%20Tijara%20HMS%20licence%3F" target="_blank" rel="noopener">Ask for the price on WhatsApp</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section section-muted">
+        <div class="wrap split">
+          <header class="section-head">
+            <h2>Questions</h2>
+            <p>Something else? <a href="#contact">Get in touch</a>.</p>
+          </header>
+          <div class="faq-list">
+            <details>
+              <summary>Do I need internet?</summary>
+              <p>No. Rooms, residents, payments, the gate and reports all work offline. Internet is only used for updates and optional Google Drive or email backups.</p>
+            </details>
+            <details>
+              <summary>Where are my records kept?</summary>
+              <p>On your own computer, in a database that ships with the app. Nothing is sent to us. Uninstalling keeps your records, and backups run every day.</p>
+            </details>
+            <details>
+              <summary>Can I run more than one hostel?</summary>
+              <p>Yes. Add as many hostels as you run, boys', girls' or both. Staff work in the hostels you give them, and the owner sees profit for each side by side.</p>
+            </details>
+            <details>
+              <summary>Can my staff use it in Urdu?</summary>
+              <p>Yes. Each person picks <span lang="ur">اردو</span> or English for themselves, and the screens turn right to left in Urdu.</p>
+            </details>
+            <details>
+              <summary>What happens when the trial ends?</summary>
+              <p>Tijara HMS locks until a licence key is entered. Nothing is deleted, and the owner can still make a backup. Enter the key and everything opens again at once.</p>
+            </details>
+            <details>
+              <summary>How do updates work?</summary>
+              <p>The app downloads new versions in the background and installs them when it next opens. Updates never touch your records.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="wrap contact-row">
+          <div>
+            <h2>See it running in your hostel</h2>
+            <p>Licence, pricing or setup help. Message us on WhatsApp or email, in English or Urdu.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-lg btn-whatsapp" href="https://wa.me/923106884650?text=Assalam%20o%20Alaikum%2C%20I%27d%20like%20to%20know%20more%20about%20Tijara%20HMS." target="_blank" rel="noopener"><svg class="wa" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg> WhatsApp +92 310 6884650</a>
+            <a class="btn btn-lg btn-secondary" href="mailto:raoahsan110@gmail.com">raoahsan110@gmail.com</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <div class="wrap foot-row">
+        <span class="brand brand-sm"><img class="mark" src="../assets/mark-emerald.svg" alt="" width="20" height="16" /> Tijara HMS</span>
+        <nav aria-label="Footer">
+          <a href="#download">Download</a>
+          <a href="#pricing">Pricing</a>
+          <a href="https://github.com/AhsanRao/tijara-hms-releases/releases">Releases</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="../">Tijara POS</a>
+          <a href="https://wa.me/923106884650" target="_blank" rel="noopener">WhatsApp</a>
+        </nav>
+        <span class="copy">© <span id="year">2026</span> Tijara</span>
+      </div>
+    </footer>
+
+    <script src="hms.js" defer></script>
+  </body>
+</html>
