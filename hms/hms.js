@@ -1,6 +1,7 @@
-// Tijara HMS page: latest-release download links, the theme switch and the mobile menu.
+// Tijara HMS page: latest-release download links, install tabs, the theme switch and the menu.
 // The page reads fine with none of it.
 const REPO = 'AhsanRao/tijara-hms-releases'
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches
 
 document.getElementById('year').textContent = String(new Date().getFullYear())
 
@@ -14,6 +15,17 @@ function visitorAsset() {
   return [null, null]
 }
 
+// A download also opens the steps for that computer, since the first launch shows a warning.
+function showInstallOnDownload(link, assetName) {
+  link.addEventListener('click', (event) => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return
+    const os = assetName.startsWith('win-') ? 'win' : assetName.startsWith('mac-') ? 'mac' : 'linux'
+    const tab = osTabs.find((t) => t.dataset.os === os)
+    if (tab) selectOs(tab, false)
+    document.getElementById('install').scrollIntoView({ behavior: calm ? 'instant' : 'smooth', block: 'start' })
+  })
+}
+
 async function linkLatestRelease() {
   const res = await fetch(`https://api.github.com/repos/${REPO}/releases/latest`)
   if (!res.ok) return
@@ -24,6 +36,7 @@ async function linkLatestRelease() {
     const asset = release.assets.find((a) => a.name.endsWith(card.dataset.asset))
     if (!asset) continue
     card.href = asset.browser_download_url
+    showInstallOnDownload(card, card.dataset.asset)
     const ver = document.createElement('span')
     ver.className = 'ver'
     ver.textContent = `v${version} · ${Math.round(asset.size / 1e6)} MB`
@@ -31,6 +44,7 @@ async function linkLatestRelease() {
     if (card.dataset.asset === mine) {
       card.classList.add('mine')
       document.getElementById('hero-download').href = asset.browser_download_url
+      showInstallOnDownload(document.getElementById('hero-download'), card.dataset.asset)
       document.getElementById('hero-download-label').textContent = `Download for ${osName}`
     }
   }
@@ -38,6 +52,36 @@ async function linkLatestRelease() {
     `Version ${version}. Every feature free for 14 days, no card needed. A one-time licence keeps it running after.`
 }
 linkLatestRelease().catch(() => {})
+
+/* --- Install steps: one tab per OS, opening on the visitor's own ----------------------------- */
+
+const osTabs = [...document.querySelectorAll('#install [role="tab"]')]
+
+function selectOs(tab, focus) {
+  for (const t of osTabs) {
+    const on = t === tab
+    t.setAttribute('aria-selected', String(on))
+    t.tabIndex = on ? 0 : -1
+    document.getElementById(t.getAttribute('aria-controls')).hidden = !on
+  }
+  if (focus) tab.focus()
+}
+
+for (const [i, tab] of osTabs.entries()) {
+  tab.addEventListener('click', () => selectOs(tab, false))
+  tab.addEventListener('keydown', (e) => {
+    const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key]
+    if (step) {
+      e.preventDefault()
+      selectOs(osTabs[(i + step + osTabs.length) % osTabs.length], true)
+    }
+  })
+}
+{
+  const os = { Windows: 'win', Mac: 'mac', Linux: 'linux' }[visitorAsset()[1]]
+  const mine = osTabs.find((t) => t.dataset.os === os)
+  if (mine) selectOs(mine, false)
+}
 
 /* --- Theme toggle: OS setting by default, visitor's pick remembered ------------------------ */
 
